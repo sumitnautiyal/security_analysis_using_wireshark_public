@@ -101,7 +101,7 @@ The study highlights how everyday network traffic can inadvertently leak sensiti
 LIVE5G-Network-Traffic-Analysis
 │
 ├── README.md # Project documentation (this file)
-├─screenshots/ # Key Wireshark screenshots (DNS, TCP, HTTP)
+├  ─screenshots/ # Key Wireshark screenshots (DNS, TCP, HTTP)
 
 ```
 The full course report and the packet captures are not published. The report is coursework for CS 427/527, and the captures contain personal data from my own devices.
