@@ -101,11 +101,7 @@ The study highlights how everyday network traffic can inadvertently leak sensiti
 LIVE5G-Network-Traffic-Analysis
 │
 ├── README.md # Project documentation (this file)
-├── captures/ # Sanitized Wireshark .pcap samples
-├── screenshots/ # Key Wireshark screenshots (DNS, TCP, HTTP)
-├── Live_5G_Traffic_Report.pdf # Full technical report (slides)
-├── filters_reference.txt # Wireshark filters used in analysis
-└── findings_summary.md # Condensed analysis & results
+├─screenshots/ # Key Wireshark screenshots (DNS, TCP, HTTP)
 
 ```
 The full course report and the packet captures are not published. The report is coursework for CS 427/527, and the captures contain personal data from my own devices.
