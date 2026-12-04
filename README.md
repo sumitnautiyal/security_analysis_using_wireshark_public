@@ -108,6 +108,7 @@ LIVE5G-Network-Traffic-Analysis
 └── findings_summary.md # Condensed analysis & results
 
 ```
+The full course report and the packet captures are not published. The report is coursework for CS 427/527, and the captures contain personal data from my own devices.
 
 ## Screenshots
 
